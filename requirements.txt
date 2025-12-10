@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+pandas
+numpy
+aiohttp
+python-multipart
+google-generativeai

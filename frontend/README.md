@@ -1,0 +1,1 @@
+# Frontend Placeholder\n\nThis project uses Next.js. In a real environment, you would run:\n\n```bash\nnpx create-next-app@latest frontend\n```\n\nFor this deliverable, the backend is the primary focus. The API is ready to serve the frontend.
