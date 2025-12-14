@@ -99,6 +99,7 @@ class BinanceFetcher:
         for d in data:
             values.append({
                 "symbol": self.symbol,
+                "interval": self.interval,
                 "timestamp": d["timestamp"],
                 "open": d["open"],
                 "high": d["high"],
@@ -110,7 +111,7 @@ class BinanceFetcher:
         # Upsert (ON CONFLICT DO UPDATE)
         stmt = insert(MarketData).values(values)
         stmt = stmt.on_conflict_do_update(
-            index_elements=['symbol', 'timestamp'],
+            index_elements=['symbol', 'interval', 'timestamp'],
             set_={
                 'open': stmt.excluded.open,
                 'high': stmt.excluded.high,

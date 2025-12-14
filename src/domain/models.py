@@ -14,6 +14,7 @@ class MarketData(Base):
     __tablename__ = "market_data"
 
     symbol = Column(String(20), primary_key=True, index=True)
+    interval = Column(String(5), primary_key=True) # e.g., "1h", "4h"
     timestamp = Column(DateTime(timezone=True), primary_key=True)
     open = Column(Float, nullable=False)
     high = Column(Float, nullable=False)
